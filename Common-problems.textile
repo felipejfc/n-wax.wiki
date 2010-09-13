@@ -1,0 +1,3 @@
+# Error invoking method 'addSubview:' on 'UIWindow' because *** -[??? superview]: unrecognized selector sent to instance
+
+If you are trying to add a UIViewController, make sure you are adding the view, not the viewController.
