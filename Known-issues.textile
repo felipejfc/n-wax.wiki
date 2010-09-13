@@ -1,0 +1,1 @@
+* Don't override dealloc in lua... this seems to cause problems for some people.
