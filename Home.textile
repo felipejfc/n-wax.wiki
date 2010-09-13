@@ -1,4 +1,4 @@
 **Wax!**
 
-[[Common problems]]
-[[Known issues]]
+[[Common Problems]]
+[[Known Issues]]
