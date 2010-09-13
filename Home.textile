@@ -1,1 +1,4 @@
-Welcome to the objlua wiki!
+**Wax!**
+
+[[Common problems]]
+[[Known issues]]
