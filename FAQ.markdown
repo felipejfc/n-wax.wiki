@@ -20,4 +20,6 @@ Common Errors
 
   Did you declare the protocols in your waxClass? It should look like this.
 
-    waxClass{MyController", UI.TableViewController, protocols={"UITableViewDelegate", "UITableViewDataSource"}}  ```
+```lua
+    waxClass{MyController", UI.TableViewController, protocols={"UITableViewDelegate", "UITableViewDataSource"}}  
+```
