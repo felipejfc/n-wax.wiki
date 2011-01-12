@@ -1,5 +1,4 @@
-Install Wax
------------
+## Install Wax
 
 1. [Download wax](https://github.com/probablycorey/wax/archives/master) or use
    git and clone it [http://github.com/probablycorey/wax/](http://github.com/probablycorey/wax/)
