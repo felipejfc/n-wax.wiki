@@ -21,5 +21,5 @@ Common Errors
   Did you declare the protocols in your waxClass? It should look like this.
 
 ```lua
-    waxClass{MyController", UITableViewController, protocols={"UITableViewDelegate", "UITableViewDataSource"}}  
+    waxClass{"MyController", UITableViewController, protocols={"UITableViewDelegate", "UITableViewDataSource"}}  
 ```
