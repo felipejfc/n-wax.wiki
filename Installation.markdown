@@ -35,79 +35,79 @@ Let's write some Lua!
 
 * Create a new Objective-C controller class with this call 
 
-<code>
-waxClass{"MyTableViewController", UITableViewController}
-</code>
+```lua
+    waxClass{"MyTableViewController", UITableViewController}
+```
 
 *  Now add the init function, it will setup the tableView's contents and call 
    the super's init (just like in Objective-C!)
 
-<code>
-function init(self)
-  self.super:initWithStyle(UITableViewStylePlain)
+```lua
+    function init(self)
+      self.super:initWithStyle(UITableViewStylePlain)
 
-  -- Here are the tableView's contents
-  self.things = {"Planes", "Trains", "Automobiles"}
+      -- Here are the tableView's contents
+      self.things = {"Planes", "Trains", "Automobiles"}
 
-  return self
-end
-</code>
+      return self
+    end
+```
 
 * Now we need to implement methods from the **UIDataSource** protocol. 
   The final **MyTableViewController.lua** file should look like this.
 
-<code>
-waxClass{"MyTableViewController", UITableViewController}
-    
-function init(self)
-  self.super:initWithStyle(UITableViewStylePlain)
+```lua
+    waxClass{"MyTableViewController", UITableViewController}
+        
+    function init(self)
+      self.super:initWithStyle(UITableViewStylePlain)
 
-   -- Here are the tableView's contents
-  self.things = {"Planes", "Trains", "Automobiles"}
+       -- Here are the tableView's contents
+      self.things = {"Planes", "Trains", "Automobiles"}
 
-  return self
-end
-    
-function numberOfSectionsInTableView(self, tableView)
-  return 1
-end
+      return self
+    end
+        
+    function numberOfSectionsInTableView(self, tableView)
+      return 1
+    end
 
-function tableView_numberOfRowsInSection(self, tableView, section)
-  return #self.things
-end
+    function tableView_numberOfRowsInSection(self, tableView, section)
+      return #self.things
+    end
 
-function tableView_cellForRowAtIndexPath(self, tableView, indexPath)
-  local identifier = "MyTableViewControllerCell"
-  local cell = tableView:dequeueReusableCellWithIdentifier(identifier) or
-               UITableViewCell:initWithStyle_reuseIdentifier(UITableViewCellStyleDefault, identifier)
+    function tableView_cellForRowAtIndexPath(self, tableView, indexPath)
+      local identifier = "MyTableViewControllerCell"
+      local cell = tableView:dequeueReusableCellWithIdentifier(identifier) or
+                   UITableViewCell:initWithStyle_reuseIdentifier(UITableViewCellStyleDefault, identifier)
 
-  local thing = self.things[indexPath:row() + 1] -- Must +1 because Lua arrays are 1 based
-  cell:textLabel():setText(thing)
+      local thing = self.things[indexPath:row() + 1] -- Must +1 because Lua arrays are 1 based
+      cell:textLabel():setText(thing)
 
-  return cell
-end
-</code>
+      return cell
+    end
+```
 
 * All that is left is to create an instance of **MyTableViewController** 
   and add it to the main window. We do this by editing 
   **APP_ROOT/scripts/AppDelegate.lua**. This is the same as the 
   UIApplicationDelegate you use in an Objective-C app.
 
-  <code>
-  require "MyTableViewController"
+```lua
+    require "MyTableViewController"
 
-   waxClass{"AppDelegate", protocols = {"UIApplicationDelegate"}}
- 
-   function applicationDidFinishLaunching(self, application)
-     local frame = UIScreen:mainScreen():bounds()
-     self.window = UIWindow:initWithFrame(frame)
-     
-     self.controller = MyTableViewController:init()
-     self.window:addSubview(self.controller:view())
-     
-     self.window:makeKeyAndVisible()
-   end
-   </code>
+    waxClass{"AppDelegate", protocols = {"UIApplicationDelegate"}}
+
+    function applicationDidFinishLaunching(self, application)
+      local frame = UIScreen:mainScreen():bounds()
+      self.window = UIWindow:initWithFrame(frame)
+       
+      self.controller = MyTableViewController:init()
+      self.window:addSubview(self.controller:view())
+       
+      self.window:makeKeyAndVisible()
+    end
+```
 
 * Run the app... You will have a really simple UITableView that was created
   via Lua! It's up to you to make it awesome.

@@ -9,8 +9,7 @@ available in Lua! What are you waiting for, give it a shot!
 
 [[Overview]]
 
-[[Installation]]
-[[Install in existing product|Installation-existing]]
+[[Installation]] or [[Install in existing product|Installation-existing]]
 
 [[FAQ]]
 
