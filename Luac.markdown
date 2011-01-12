@@ -13,12 +13,12 @@ First get a 32-bit version of Lua installed on your Mac
 
 2. Patch LUA_SOURCE/src/Makefile to make it 32-bit 
   
-  ```bash
-   # Change this line
-   macosx:
-   - 	$(MAKE) all MYCFLAGS=-DLUA_USE_LINUX MYLIBS="-lreadline"
-   + 	$(MAKE) all MYCFLAGS="-DLUA_USE_LINUX -arch i386" MYLIBS="-arch i386 -lreadline"
-   ```
+```bash
+       # Change this line
+       macosx:
+       -  	$(MAKE) all MYCFLAGS=-DLUA_USE_LINUX MYLIBS="-lreadline"
+       + 	$(MAKE) all MYCFLAGS="-DLUA_USE_LINUX -arch i386" MYLIBS="-arch i386 -lreadline"
+```
 
 3. Make Lua:
    `make macosx`
