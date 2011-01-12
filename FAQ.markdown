@@ -3,7 +3,7 @@ Questions
 
 * Q: Can I use luac to compile my lua files to the phone
 
-  A: You sure can! Check out [this page|Luac] for instructions
+  A: You sure can! Check out [[this page|Luac]] for instructions
 
 Common Errors
 -------------
