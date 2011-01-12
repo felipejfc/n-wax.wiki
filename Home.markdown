@@ -1,15 +1,14 @@
 Wax
 ===
 
-Wax is a framework that lets you write iPhone apps in 
-[Lua](http://www.lua.org/about.html). It bridges Objective-C and Lua using the 
-Objective-C runtime. With Wax **anything** you can do in Objective-C is **automatically**
-available in Lua! What are you waiting for, give it a shot!
+Wax is a framework that lets you write iPhone apps in [Lua](http://www.lua.org/about.html). It bridges Objective-C and Lua using the Objective-C runtime. With Wax **anything** you can do in Objective-C is **automatically** available in Lua! What are you waiting for, give it a shot!
 
 
 [[Overview]]
 
 [[Installation]] or [[Install in existing product|Installation-existing]]
+
+[[Examples|https://github.com/probablycorey/wax/tree/master/examples]]
 
 [[FAQ]]
 

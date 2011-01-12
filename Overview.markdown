@@ -1,6 +1,4 @@
-Here is a quick tour of the Wax framework. By the end you should have a better understanding of how Wax interacts with Objective-C.
-
-----------------
+### Here is a quick tour of the Wax framework. By the end you should have a better understanding of how Wax interacts with Objective-C.
 
 * Wax is a Lua bridge to Objective-C. This means you can write Lua that talks to Objective-C
   and you can write Objective-C that talks with Lua!
@@ -22,7 +20,7 @@ Here is a quick tour of the Wax framework. By the end you should have a better u
     local view = UIView.initWithFrame(CGRect(0, 0, 100, 100))
 ```
 
-* To create an Objective-C class from Lua, call the function **waxClass{CLASS\_NAME, PARENT_CLASS}**.
+* To create an Objective-C class from Lua, call the function `waxClass{CLASS\_NAME, PARENT_CLASS}`.
   All subsequent functions (within the same file) you add to that Lua file will be automatically added 
   to your new class as instance methods.
 
@@ -35,7 +33,7 @@ Here is a quick tour of the Wax framework. By the end you should have a better u
     -- REMEMBER! Protocols need to be added as strings (This is because they are not classes)
 ```
 
-* Calling a Lua function with brackets **{}** instead of parenthesis **()** (like in the above call to **waxClass**) 
+* Calling a Lua function with brackets **{}** instead of parenthesis **()** (like in the above call to `waxClass`) 
   is just syntactic sugar for calling a function with a single table as the argument. 
 
 ```lua
@@ -45,17 +43,17 @@ Here is a quick tour of the Wax framework. By the end you should have a better u
     -- ...omitting the parenthesis is much more pretty, so that's how we roll.
 ```
 
-* For waxClass functions, the first argument must be **self**. This is how Wax mimics Objective-C's 
+* For waxClass functions, the first argument must be `self`. This is how Wax mimics Objective-C's 
   object orientated model.
     
 ```lua
     waxClass{"MyClass", NSObject}
 
-    -- Notice the first argument is self... this will hold the instance of **MyClass** 
+    -- Notice the first argument is self... this will hold the instance of `MyClass` 
     function storeWords(self, words)
       self.words = words
       
-      -- Wax creates a **super** variable on the self object. 
+      -- Wax creates a `super` variable on the self object. 
       -- Use that to call a method on the object's super class.
       self.super:words(self)
     end
@@ -77,13 +75,13 @@ Here is a quick tour of the Wax framework. By the end you should have a better u
 * If an Objective-C method takes multiple arguments, the method call uses underscores **_**
   instead of colons like Objective-C does.
 
-    In Objective-C...
+  In Objective-C...
 
 ```objc
     [UIAlertView initWithTitle:@"title" message:@"message" delegate:nil];
 ```
 
-    With Wax...
+  With Wax...
 
 ```lua
     UIAlertView:initWithTitle_message_delegate("title", "message", nil)
@@ -130,7 +128,7 @@ Here is a quick tour of the Wax framework. By the end you should have a better u
     -- NSNumbers become Lua numbers
 ```
 
-* Sometimes you don't want an Objective-C object to be coerced, for that use the **toobjc** method.
+* Sometimes you don't want an Objective-C object to be coerced, for that use the `toobjc` method.
 
 ```lua
     -- if you are trying to call an NSString method, this will fail ...
@@ -142,7 +140,7 @@ Here is a quick tour of the Wax framework. By the end you should have a better u
     toobjc(string):capitalizedString()
 ```
 
-* Enums, like **UITableViewStylePlain**, are hardcoded. For now the most commonly used ones are declared 
+* Enums, like `UITableViewStylePlain`, are hardcoded. For now the most commonly used ones are declared 
   in **APP_ROOT/wax/stdlib/enums.lua**. In the future I hope to get [BridgeSupport](http://bridgesupport.macosforge.org/trac/)
   working for the iPhone so all enums & structs can be created automatically.
 
