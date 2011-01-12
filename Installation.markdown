@@ -1,7 +1,3 @@
-This is how you install a fresh version of Wax. If you would rather just
-drag and drop the wax.framework into your app, check out the [[Framework
-Installation]] page.
-
 Install Wax
 -----------
 
@@ -25,40 +21,40 @@ Create a new project
 Let's write some Lua!
 ---------------------
 
-1. You don't need to edit the Lua code from Xcode, it's all located in
-   the APP\_ROOT/scripts directory, so open up your favorite text editor 
-   and go at it! You should also look at Wax's Standard Library files at 
-   APP_ROOT/wax/lib/stdlib. These contain helpful code you can use!
+* You don't need to edit the Lua code from Xcode, it's all located in
+  the APP\_ROOT/scripts directory, so open up your favorite text editor 
+  and go at it! You should also look at Wax's Standard Library files at 
+  APP_ROOT/wax/lib/stdlib. These contain helpful code you can use!
 
     * If you want to use TextMate type **rake tm** from APP_ROOT to setup a project. Also install the [wax-bundle](http://github.com/probablycorey/wax.tmbundle) for some helpful keyboard shortcuts.
     * If Xcode strikes your fancy, you could try [capgo.com's](http://www.capgo.com/Resources/SoftwareDev/SoftwareCorner.html) syntax highlighting plugin.
     * If you use vi or Emacs, you probably know how to install Lua
       support by yourself.
 
-2. To create the TableView, first create a new file called **APP_ROOT/scripts/MyTableViewController.lua** 
+* To create the TableView, first create a new file called **APP_ROOT/scripts/MyTableViewController.lua** 
 
-3. Create a new Objective-C controller class with this call 
-    
+* Create a new Objective-C controller class with this call 
+
 <code>
 waxClass{"MyTableViewController", UITableViewController}
 </code>
 
-4. Now add the init function, it will setup the tableView's contents and call 
+*  Now add the init function, it will setup the tableView's contents and call 
    the super's init (just like in Objective-C!)
-   
+
 <code>
 function init(self)
   self.super:initWithStyle(UITableViewStylePlain)
-  
-   -- Here are the tableView's contents
+
+  -- Here are the tableView's contents
   self.things = {"Planes", "Trains", "Automobiles"}
 
   return self
 end
 </code>
 
-5. Now we need to implement methods from the **UIDataSource** protocol. 
-   The final **MyTableViewController.lua** file should look like this.
+* Now we need to implement methods from the **UIDataSource** protocol. 
+  The final **MyTableViewController.lua** file should look like this.
 
 <code>
 waxClass{"MyTableViewController", UITableViewController}
@@ -92,26 +88,26 @@ function tableView_cellForRowAtIndexPath(self, tableView, indexPath)
 end
 </code>
 
-6. All that is left is to create an instance of **MyTableViewController** 
-   and add it to the main window. We do this by editing 
-   **APP_ROOT/scripts/AppDelegate.lua**. This is the same as the 
-   UIApplicationDelegate you use in an Objective-C app.
+* All that is left is to create an instance of **MyTableViewController** 
+  and add it to the main window. We do this by editing 
+  **APP_ROOT/scripts/AppDelegate.lua**. This is the same as the 
+  UIApplicationDelegate you use in an Objective-C app.
 
-<code>
-require "MyTableViewController"
+  <code>
+  require "MyTableViewController"
 
-waxClass{"AppDelegate", protocols = {"UIApplicationDelegate"}}
+   waxClass{"AppDelegate", protocols = {"UIApplicationDelegate"}}
+ 
+   function applicationDidFinishLaunching(self, application)
+     local frame = UIScreen:mainScreen():bounds()
+     self.window = UIWindow:initWithFrame(frame)
+     
+     self.controller = MyTableViewController:init()
+     self.window:addSubview(self.controller:view())
+     
+     self.window:makeKeyAndVisible()
+   end
+   </code>
 
-function applicationDidFinishLaunching(self, application)
-  local frame = UIScreen:mainScreen():bounds()
-  self.window = UIWindow:initWithFrame(frame)
-  
-  self.controller = MyTableViewController:init()
-  self.window:addSubview(self.controller:view())
-  
-  self.window:makeKeyAndVisible()
-end
-</code>
-
-7. Run the app... You will have a really simple UITableView that was created
-   via Lua! It's up to you to make it awesome.
+* Run the app... You will have a really simple UITableView that was created
+  via Lua! It's up to you to make it awesome.

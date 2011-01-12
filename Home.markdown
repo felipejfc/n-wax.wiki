@@ -9,7 +9,8 @@ available in Lua! What are you waiting for, give it a shot!
 
 [[Overview]]
 
-[[Installation]] how to install and setup wax
+[[Installation]]
+[[Install in existing product|Installation-existing]]
 
 [[FAQ]]
 
