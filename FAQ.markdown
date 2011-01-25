@@ -1,9 +1,16 @@
 Questions
 ---------
+* **Q: Does Wax work with [Cocos2D](www.cocos2d-iphone.org)?**
+  
+  A: Yes! There is also a [sample Xcode project](https://github.com/snappycode/cocowax) you can use as a starting point.
 
-* Q: Can I use luac to compile my lua files to the phone
+* **Q: Can I use luac to compile my lua files to the phone**
 
   A: You sure can! Check out [[this page|Luac]] for instructions
+
+* **Q: Do I need to use Git to download Wax**
+  
+  A: No, you can also download it via this url [https://github.com/probablycorey/wax/archives/master](https://github.com/probablycorey/wax/archives/master)
 
 Common Errors
 -------------
