@@ -26,7 +26,7 @@ First get a 32-bit version of Lua installed on your Mac
 Add a Build Phase to your project
 ---
 
-** This won't work if you are using the wax.framework. It is easy to do, I'd just like someone else to document it. **
+** This won't work if you are using the wax.framework (That would be easy to do, I'd just like someone else to document it.)**
 
 1. Open your project in Xcode and click ** Project > Edit Active Target **
 
