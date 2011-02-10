@@ -12,7 +12,7 @@ First get a 32-bit version of Lua installed on your Mac
 1. Download the Lua source from http://www.lua.org/download.html
 
 2. Patch LUA_SOURCE/src/Makefile to make it 32-bit 
-  
+
 ```bash
     # Change this line
     macosx:
@@ -23,8 +23,12 @@ First get a 32-bit version of Lua installed on your Mac
     # readline, try removing '-lreadline'
 ```
 
-3. Make Lua:
-   `make macosx`
+3. Make and install Lua:
+
+````bash
+    make macosx
+    sudo make install
+```
 
 Add a Build Phase to your project
 ---
