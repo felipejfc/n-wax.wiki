@@ -18,6 +18,9 @@ First get a 32-bit version of Lua installed on your Mac
     macosx:
     -  	$(MAKE) all MYCFLAGS=-DLUA_USE_LINUX MYLIBS="-lreadline"
     + 	$(MAKE) all MYCFLAGS="-DLUA_USE_LINUX -arch i386" MYLIBS="-arch i386 -lreadline"
+
+    # If you are having trouble compiling this because of 
+    # readline, try removing '-lreadline'
 ```
 
 3. Make Lua:
