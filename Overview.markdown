@@ -111,6 +111,7 @@
     -- You can assign anything to an instance and it will stick around 
 ```
 
+
 * Wax will try and coerce Objective-C objects into Lua primatives. It also does the reverse, if an Objective-C 
   methods takes an NSString argument, you can just pass it a Lua string.
 
@@ -143,6 +144,10 @@
 * Enums, like `UITableViewStylePlain`, are hardcoded. For now the most commonly used ones are declared 
   in **APP_ROOT/wax/stdlib/enums.lua**. In the future I hope to get [BridgeSupport](http://bridgesupport.macosforge.org/trac/)
   working for the iPhone so all enums & structs can be created automatically.
+
+
+* To pass a selector, just use a string. For example in Objective-C selectors are written as `@selector(this:is:a:method)`. In Wax they are written as `this:is:a:method`.
+
 
 * Structs are also tricky, the most common ones are decalred in **APP_ROOT/wax/wax-scripts/structs.lua**. 
   It is easy to add structs by following the pattern found in the **structs.lua** file. 
