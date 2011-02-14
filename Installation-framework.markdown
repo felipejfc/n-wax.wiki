@@ -2,10 +2,10 @@ Where to get the framework
 ---
 * Download it [https://github.com/downloads/probablycorey/wax/wax.framework.zip](https://github.com/downloads/probablycorey/wax/wax.framework.zip)
 
-Add the wax.framework to an exisitng project
+Add the wax.framework to an existing project
 ---
 
-1. Open your project in xcode and drag wax.framework into the frameworks folder. Make sure you click the "Copy items into destination group's folder" box.
+1. Open your project in Xcode and drag wax.framework into the frameworks folder. Make sure you click the "Copy items into destination group's folder" box.
 
 2. Create a file called **init.lua** via Xcode (make sure it is added to the app's bundle!) Add a code like this
 
