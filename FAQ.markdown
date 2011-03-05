@@ -30,3 +30,17 @@ Common Errors
 ```lua
     waxClass{"MyController", UITableViewController, protocols={"UITableViewDelegate", "UITableViewDataSource"}}  
 ```
+
+* **Could not find protocol named 'XXX'**
+
+First try adding the protocol to the file `ProtocolLoader.h` located in your project (This file is included
+in the Wax XCode template.) If that doesn't fix the problem, follow the steps below.
+
+Are you using a framework (like `MapKit` or `MessageUI`) that isn't included by default? You
+will need to add it to your project
+
+1) In Xcode, right-click "Frameworks" -> "Add" -> "Existing Frameworks".
+
+2) Then select "XXX.framework" and click OK.
+
+3) In main.m import the framework. For example, with MapKit you would type `#import <MapKit/MapKit.h>`
