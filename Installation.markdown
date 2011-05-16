@@ -1,6 +1,8 @@
 Install Wax
 -----------
 
+**We recommend that you use Xcode 3 for Wax projects now. Xcode 4's template system is still a little wonky so just use Xcode 3 for now.**
+
 1. [Download wax](https://github.com/probablycorey/wax/archives/master) or use git and clone it [http://github.com/probablycorey/wax/](http://github.com/probablycorey/wax/)
 
 2. From the shell, **cd** into wax folder created above and type **rake install**. This will install an xcode project template.
