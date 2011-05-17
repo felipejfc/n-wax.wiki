@@ -11,7 +11,7 @@ Add the wax.framework to an existing project
 
 ```lua
     puts("ZOMG, LUA IS RUNNING")
-    puts("Here is Lua talking to ObjC %s", tostring(UIApplication:sharedApplication())")
+    puts("Here is Lua talking to ObjC %s", tostring(UIApplication:sharedApplication()))
 ```
 
 3. Open up your AppDelegate file and import the wax header file by adding this line...
