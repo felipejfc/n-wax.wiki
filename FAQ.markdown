@@ -4,22 +4,22 @@ Questions
   
 Yes! There is also a [sample Xcode project](https://github.com/snappycode/cocowax) you can use as a starting point.
 
-* **Can I use luac to compile my lua files to the phone**
+* **Can I use luac to compile my lua files to the phone?**
 
 You sure can! Check out [[this page|Luac]] for instructions
 
-* **Do I need to use Git to download Wax**
+* **Do I need to use Git to download Wax?**
   
 No, you can also download it via this url [https://github.com/probablycorey/wax/archives/master](https://github.com/probablycorey/wax/archives/master)
 
 Common Errors
 -------------
-* **Error invoking method 'addSubview:' on 'UIWindow' because -[??? superview]: unrecognized selector sent to instance**
+* **Error invoking method 'addSubview:' on 'UIWindow' because -[??? superview]: unrecognized selector sent to instance?**
 
   If you are trying to add a UIViewController, make sure you are adding the view, not the viewController.
 
 
-* **-[NSCFNumber isEqualToString:]: unrecognized selector sent to instance 0xXXXXXXXX**
+* **-[NSCFNumber isEqualToString:]: unrecognized selector sent to instance 0xXXXXXXXX?**
 
   Objective-C expects a string but you sent it something else. If you want to send an object as a string use the tostring() function first.
 
@@ -31,7 +31,7 @@ Common Errors
     waxClass{"MyController", UITableViewController, protocols={"UITableViewDelegate", "UITableViewDataSource"}}  
 ```
 
-* **Could not find protocol named 'XXX'**
+* **Could not find protocol named 'XXX'?**
 
 First try adding the protocol to the file `ProtocolLoader.h` located in your project (This file is included
 in the Wax XCode template.) If that doesn't fix the problem, follow the steps below.
