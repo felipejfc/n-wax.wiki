@@ -24,7 +24,7 @@ Add the wax.framework to an existing project
    method, add this line.
 
 ```objc
-   wax_start("init.lua", nil)
+   wax_start("init.lua", nil);
    // To add wax with extensions, use this line instead
    // #import "wax/http.h"
    // #import "wax/json.h"
