@@ -26,9 +26,11 @@ Add the wax.framework to an existing project
 ```objc
    wax_start("init.lua", nil);
    // To add wax with extensions, use this line instead
-   // #import "wax/http.h"
-   // #import "wax/json.h"
-   // wax_start("init.lua", luaopen_wax_http, luaopen_wax_json, nil);
+   // #import "wax/wax_http.h"
+   // #import "wax/wax_json.h"
+   // #import "wax/wax_filesystem.h"
+
+   // wax_start("init.lua", luaopen_wax_http, luaopen_wax_json, luaopen_wax_filesystem, nil);
 ```
 
 **All done**, build your app and you will see Lua printed out some code to the Xcode console.
