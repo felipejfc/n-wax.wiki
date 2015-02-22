@@ -1,11 +1,9 @@
 Install Wax
 -----------
 
-1. [Download wax](https://github.com/probablycorey/wax/archives/master) or use git and clone it [http://github.com/probablycorey/wax/](http://github.com/probablycorey/wax/)
+1. [Download wax_arm64](https://github.com/felipejfc/wax_arm64/archives/master) or use git and clone it [http://github.com/probablycorey/wax/](http://github.com/probablycorey/wax/)
 
-2. From the shell, **cd** into wax folder created above and type **rake install**. This will install an xcode project template.
-
-3. Don't know Lua? If you are familiar with Javascript, Python, Ruby or any dynamic language you can learn the basics of Lua in 15 minutes! You can check out [these free tutorials](http://lua-users.org/wiki/TutorialDirectory) or buy a copy of [Programing in Lua](http://www.inf.puc-rio.br/~roberto/pil2/).
+2. Don't know Lua? If you are familiar with Javascript, Python, Ruby or any dynamic language you can learn the basics of Lua in 15 minutes! You can check out [these free tutorials](http://lua-users.org/wiki/TutorialDirectory) or buy a copy of [Programing in Lua](http://www.inf.puc-rio.br/~roberto/pil2/).
 
 Create a new project
 --------------------
