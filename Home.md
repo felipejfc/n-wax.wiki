@@ -8,8 +8,6 @@ Wax is a framework that lets you write iPhone apps in [Lua](http://www.lua.org/a
 
 [[Installation]] 
 
-[[Install using framework|Installation-framework]]
-
 [[Examples|https://github.com/felipejfc/wax_arm64/tree/master/examples]]
 
 [[FAQ]]
