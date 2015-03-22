@@ -8,10 +8,6 @@ Yes! There is also a [sample Xcode project](https://github.com/snappycode/cocowa
 
 You sure can! Check out [[this page|Luac]] for instructions
 
-* **Do I need to use Git to download Wax?**
-  
-No, you can also download it via this url [https://github.com/probablycorey/wax/archives/master](https://github.com/probablycorey/wax/archives/master)
-
 Common Errors
 -------------
 * **Error invoking method 'addSubview:' on 'UIWindow' because -[??? superview]: unrecognized selector sent to instance?**
